@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>世界に勝つための陸上教室|お問い合わせフォーム</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+        <header id="header">
+            <div id="hero-index">
+                <img src="img/person-running-solid-full.svg" alt="ロゴ">
+                <h1><a href="index.html">世界に勝つための陸上教室</a></h1>
+                <a class="sns" href="https://x.com/" target="_blank">
+                    <img src="img/x-twitter-brands-solid-full.svg" alt="x"
+                        width="40px"></a>
+                <a class="sns" href="https://www.instagram.com/"
+                    target="_blank">
+                    <img src="img/instagram-brands-solid-full.svg"
+                        alt="instagram" width="40px"></a>
+
+            </div>
+
+            <nav id="icon">
+                <ul>
+                    <li id="iconItem1"><a href="index.html">ホーム</a></li>
+                    <li id="iconItem2"><a href="index.html#news">お知らせ</a></li>
+                    <li id="iconItem3"><a href="coach.html">コーチ</a></li>
+                    <li id="iconItem4"><a href="access.html">練習会場</a></li>
+                    <li id="iconItem5"><a href="money.html">料金案内</a></li>
+                    <li id="iconItem6"><a href="toi.html">お問い合わせ</a></li>
+                    <li id="iconItem7"><a href="blog">ブログ</a></li>
+                    <li id="iconItem8"><a href="mail/contact.php">お問い合わせ２</a></li>
+                </ul>
+            </nav>
+
+            <div class="toggle">
+                <span></span><span></span><span></span>
+            </div>
+
+        </header>
+
+        <section class="slide">
+            <div class="image-box">
+                <img id="main-image"
+                    src="img/istockphoto-1155484156-1024x1024.jpg">
+            </div>
+            <div class="toolbar">
+                <div class="nav">
+                    <div id="prev"><img src="img/arrow-left.svg"></div>
+                    <div id="page"></div>
+                    <div id="next"><img src="img/arrow-right.svg"></div>
+                </div>
+            </div>
+        </section>
+
+        <main id="form-main">
+            <form id="contactform" action="./toi_mail/sendmail.php" method="post">
+                <p><label for="message type">お問い合わせの種類</label><br>
+                    <select name="kind">
+                        <option value="1">体験入部のお問い合わせ</option>
+                        <option value="2">イベントに関するお問い合わせ</option>
+                        <option value="3">その他連絡など</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="name">お名前</label><br>
+                    <input type="text" id="name" name="name">
+                </p>
+
+                <p>
+                    陸上経験はありますか？<br>
+                    <input type="radio" name="first" value="yes">はい<br>
+                    <input type="radio" name="first" value="no">いいえ<br>
+                </p>
+
+                <p>
+                    専門種目を選択してください<br>
+                    <label class="job"> <input type="checkbox" name="track[]"
+                            value="100">100m・200m</label>
+                    <label class="job"><input type="checkbox" name="track[]"
+                            value="400">400m</label>
+                    <label class="job"><input type="checkbox" name="track[]"
+                            value="800">800m・1500m</label>
+                    <label class="job"><input type="checkbox" name="track[]"
+                            value="5000">3000m・5000m</label>
+                    <label class="job"><input type="checkbox" name="track[]"
+                            value="ta">その他</label>
+                </p>
+
+                <p>
+                    このクラブを知ったきっかけ<br>
+                    <label class="job"><input type="checkbox" name="know[]"
+                            value="friend">友人や先生からの紹介</label><br>
+                    <label class="job"><input type="checkbox" name="know[]"
+                            value="sns">SNSやWebサイト・雑誌を見て</label><br>
+                    <label class="job"><input type="checkbox" name="know[]"
+                            value="erai">陸協関係者</label><br>
+                    <label class="job"><input type="checkbox" name="know[]"
+                            value="ta">その他</label>
+                </p>
+
+                <p>
+                    <label for="subject">お問い合わせの件</label><br>
+                    <input type="text" id="subject" name="subject" placeholder="タイトル">
+                </p>
+
+                <p>
+                    <label for="message">お問い合わせの具体的な内容</label><br>
+
+                    <textarea id="message" name="message"></textarea>
+                </p>
+
+                <div class="btn">
+                    <p class="submit">
+                        <input type="submit" value="送信する">
+                    </p>
+                </div>
+            </form>
+        </main>
+        <a href="toi.html" class="entry-btn">入部・体験入部はこちら</a>
+        <footer>
+            <div class="gotop">
+                <a href="#top"><img src="img/gotop.svg" alt="ページトップへ戻る"></a>
+            </div>
+            <div class="copyright">
+                <a class="sns" href="https://x.com/" target="_blank">
+                    <img src="img/x-twitter-brands-solid-full.svg" alt="x"
+                        width="60px"></a>
+                <a class="sns" href="https://www.instagram.com/"
+                    target="_blank">
+                    <img src="img/instagram-brands-solid-full.svg"
+                        alt="instagram" width="60px"></a>
+
+                <p>大阪府○○市○○町00-00-00</p><br>
+                <p>000-0000-0000</p><br>
+                <p class="copy-words">&copy;大阪から世界へ</p>
+            </div>
+        </footer>
+
+        <script
+            src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+        <script src="Javascript/slick.min.js"></script>
+        <script src="Javascript/script.js"></script>
+
+<script>
+    const form = document.getElementById("contactform");
+    const nameInput = document.getElementById("name");
+    form.addEventListener("submit", function (e) {
+
+    // 前回のエラーメッセージを削除]
+    const error = document.querySelector(".error");
+    if (error) {
+        error.remove();
+    }
+
+    // 枠線を元に戻す
+    nameInput.style.border = "";
+
+    // 名前が未入力なら
+    if (nameInput.value.trim() === "") {
+        e.preventDefault();
+
+        nameInput.style.border = "1px solid red";
+
+        nameInput.insertAdjacentHTML(
+            "afterend",
+            '<span class="error" style="color:red;"> お名前を入力してください</span>'
+        );
+    }
+});
+
+
+</script>
+    </body>
+</html>
