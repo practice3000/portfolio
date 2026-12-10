@@ -1,3 +1,0 @@
--- H2 2.5.252;
-;             
-CREATE USER IF NOT EXISTS "SA" SALT 'caf72e29397334a2' HASH 'bd9f316d42e38d4c5dcfaea135b6b1e334730f06b02aa9448ae8b120f1d557a9' ADMIN;         
