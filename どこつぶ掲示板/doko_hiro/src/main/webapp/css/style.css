@@ -1,0 +1,510 @@
+:root {
+	--bg: #efefef;
+	--surface: #ffffff;
+	--line: #bbbbbb;
+	--line-dark: #888888;
+	--text: #222222;
+	--muted: #666666;
+	--link: #0645ad;
+	--name: #117743;
+	--danger: #cc0000;
+	--width: 860px;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+	font-size: 15px;
+	line-height: 1.7;
+}
+
+a {
+	color: var(--link);
+}
+
+a:hover {
+	color: var(--danger);
+}
+
+h1 {
+	margin: 0 0 6px;
+	padding-bottom: 6px;
+	border-bottom: 2px solid var(--line-dark);
+	font-size: 1.4rem;
+}
+
+h2 {
+	margin: 24px 0 8px;
+	padding: 2px 8px;
+	background: var(--bg);
+	border: 1px solid var(--line);
+	font-size: 1rem;
+}
+
+h3 {
+	margin: 0 0 8px;
+	font-size: 1rem;
+}
+
+p {
+	margin: 6px 0;
+}
+
+.lead {
+	margin: 0 0 16px;
+	color: var(--muted);
+}
+
+.muted,
+small {
+	color: var(--muted);
+	font-size: 0.85rem;
+}
+
+.empty {
+	padding: 20px 0;
+	text-align: center;
+	color: var(--muted);
+}
+
+/* ヘッダー */
+.site-header {
+	background: var(--surface);
+	border-bottom: 1px solid var(--line-dark);
+	padding: 8px 12px;
+}
+
+.site-header .inner {
+	max-width: var(--width);
+	margin: 0 auto;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 4px 16px;
+}
+
+.site-title {
+	font-size: 1.2rem;
+	font-weight: 700;
+	color: var(--text);
+	text-decoration: none;
+}
+
+.site-title:hover {
+	color: var(--text);
+}
+
+.site-nav {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 2px 14px;
+	font-size: 0.9rem;
+}
+
+.site-nav .who {
+	color: var(--name);
+	font-weight: 700;
+}
+
+/* 中身(真ん中の白い板) */
+.container {
+	max-width: var(--width);
+	margin: 16px auto;
+	padding: 16px 20px 24px;
+	background: var(--surface);
+	border: 1px solid var(--line);
+}
+
+.card {
+	margin-bottom: 16px;
+	padding: 12px 14px;
+	background: var(--bg);
+	border: 1px solid var(--line);
+}
+
+.card h3 {
+	margin-bottom: 8px;
+}
+
+.back {
+	margin-top: 20px;
+}
+
+/* フォーム */
+input[type="text"],
+input[type="password"],
+textarea,
+select {
+	width: 100%;
+	padding: 5px 8px;
+	border: 1px solid var(--line-dark);
+	border-radius: 0;
+	background: var(--surface);
+	color: var(--text);
+	font: inherit;
+}
+
+textarea {
+	resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+	outline: 2px solid var(--link);
+	outline-offset: 0;
+}
+
+.form-row {
+	margin-bottom: 10px;
+}
+
+.form-row label {
+	display: block;
+	margin-bottom: 2px;
+	font-size: 0.9rem;
+	font-weight: 700;
+}
+
+/* ボタン */
+input[type="submit"],
+.btn {
+	display: inline-block;
+	cursor: pointer;
+	padding: 4px 16px;
+	border: 1px solid var(--line-dark);
+	border-radius: 2px;
+	background: #eeeeee;
+	color: var(--text);
+	font: inherit;
+	font-size: 0.9rem;
+	text-decoration: none;
+}
+
+input[type="submit"]:hover,
+.btn:hover {
+	background: #dddddd;
+	color: var(--text);
+}
+
+input[type="submit"].btn-block {
+	width: 100%;
+	padding: 7px;
+}
+
+input[type="submit"].btn-small,
+.btn-small {
+	padding: 1px 10px;
+	font-size: 0.8rem;
+}
+
+input[type="submit"].btn-danger,
+.btn-danger {
+	color: var(--danger);
+	border-color: var(--danger);
+	background: var(--surface);
+}
+
+input[type="submit"].btn-danger:hover,
+.btn-danger:hover {
+	background: var(--danger);
+	color: #ffffff;
+}
+
+.inline-form {
+	display: inline;
+}
+
+/* エラー */
+.error {
+	margin: 0 0 12px;
+	padding: 6px 10px;
+	border: 1px solid var(--danger);
+	background: var(--surface);
+	color: var(--danger);
+}
+
+/* ログイン・新規登録 */
+.auth-box {
+	max-width: 400px;
+	margin: 48px auto;
+	padding: 0 16px;
+}
+
+.auth-box h1 {
+	text-align: center;
+	border-bottom: none;
+	font-size: 1.8rem;
+}
+
+.auth-box .lead {
+	text-align: center;
+}
+
+.auth-box .card {
+	background: var(--surface);
+}
+
+.auth-box .sub-link {
+	margin-top: 14px;
+	text-align: center;
+}
+
+/* テーマ一覧 */
+.thread-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-top: 1px solid var(--line);
+}
+
+.thread-list li {
+	padding: 8px 4px;
+	border-bottom: 1px solid var(--line);
+}
+
+.thread-list li:hover {
+	background: var(--bg);
+}
+
+.thread-no {
+	color: var(--muted);
+}
+
+.thread-count {
+	color: var(--danger);
+	font-size: 0.9rem;
+}
+
+.thread-desc {
+	margin-left: 2em;
+	color: var(--muted);
+	font-size: 0.85rem;
+}
+
+/* つぶやき */
+.nav-row {
+	margin: 0 0 12px;
+	font-size: 0.9rem;
+}
+
+.nav-row a+a {
+	margin-left: 14px;
+}
+
+.mutter {
+	padding: 10px 4px 12px;
+	border-bottom: 1px solid var(--line);
+}
+
+.mutter-head {
+	font-size: 0.9rem;
+}
+
+.mutter-no {
+	font-weight: 700;
+	margin-right: 4px;
+}
+
+.mutter-name {
+	color: var(--name);
+	font-weight: 700;
+}
+
+.mutter-date {
+	margin-left: 8px;
+	color: var(--muted);
+}
+
+.mutter-body {
+	margin: 6px 0 8px 1.6em;
+}
+
+.mutter-title {
+	font-weight: 700;
+}
+
+.mutter-text {
+	margin: 2px 0 0;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.mutter-actions {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-left: 1.6em;
+}
+
+/* いいねボタン */
+.like-btn {
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 0 10px;
+	border: 1px solid var(--line-dark);
+	border-radius: 2px;
+	background: #eeeeee;
+	color: var(--text);
+	font: inherit;
+	font-size: 0.85rem;
+}
+
+.like-btn:hover {
+	background: #dddddd;
+}
+
+.like-btn .heart {
+	color: #888888;
+}
+
+.like-btn.liked .heart {
+	color: var(--danger);
+}
+
+/* 開いたり閉じたりする部分(修正・コメント) */
+details {
+	margin: 8px 0 0 1.6em;
+}
+
+summary {
+	cursor: pointer;
+	color: var(--link);
+	font-size: 0.9rem;
+}
+
+details[open]>summary {
+	margin-bottom: 6px;
+}
+
+.edit-form {
+	padding: 10px;
+	border: 1px solid var(--line);
+	background: var(--bg);
+}
+
+.edit-form input[type="submit"] {
+	margin-top: 4px;
+}
+
+/* コメント、リプライのような機能付き */
+.comments {
+	padding: 6px 10px;
+	border-left: 3px solid var(--line);
+}
+
+.comment {
+	padding: 4px 0;
+	border-bottom: 1px dotted var(--line);
+	font-size: 0.9rem;
+}
+
+.comment-name {
+	margin-right: 6px;
+	color: var(--name);
+	font-weight: 700;
+}
+
+.comment-form {
+	display: flex;
+	gap: 6px;
+	margin-top: 8px;
+}
+
+.comment-form input[type="text"] {
+	flex: 1;
+}
+
+/* 管理者画面 */
+.menu-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-top: 1px solid var(--line);
+}
+
+.menu-list li {
+	border-bottom: 1px solid var(--line);
+}
+
+.menu-list a {
+	display: block;
+	padding: 10px 6px;
+	text-decoration: none;
+}
+
+.menu-list a:hover {
+	background: var(--bg);
+}
+
+.table-wrap {
+	overflow-x: auto;
+}
+
+.admin-table {
+	width: 100%;
+	border-collapse: collapse;
+	background: var(--surface);
+	font-size: 0.9rem;
+}
+
+.admin-table th,
+.admin-table td {
+	padding: 6px 8px;
+	border: 1px solid var(--line-dark);
+	text-align: left;
+	vertical-align: top;
+}
+
+.admin-table th {
+	background: #dddddd;
+	white-space: nowrap;
+}
+
+.admin-table form {
+	margin: 4px 0;
+}
+
+.admin-table details {
+	margin: 0 0 4px;
+}
+
+.badge {
+	font-weight: 700;
+}
+
+.badge-wait,
+.badge-del {
+	color: var(--danger);
+}
+
+/* スマホ版 */
+@media (max-width: 600px) {
+	.container {
+		margin: 0;
+		padding: 12px;
+		border-left: none;
+		border-right: none;
+	}
+
+	.comment-form {
+		flex-direction: column;
+	}
+
+	.mutter-body,
+	.mutter-actions,
+	details {
+		margin-left: 0;
+	}
+}
